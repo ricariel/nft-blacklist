@@ -5,6 +5,10 @@ Generated automatically from [Conventional Commits](https://www.conventionalcomm
 
 ## [Unreleased]
 
+### 🐛 Bug Fixes
+
+- **ci**: Keep every pre-commit run on main ([e4cb3e2](https://git.zyria.de/pyrox/nft-blacklist/commit/e4cb3e267923740f4c952ef520a069d90ad8ea93))
+
 ### ⬆️ Dependencies
 
 - **deps**: Update pre-commit hook pyrox/pre-commit-hooks ( v1.2.1 → v1.2.3 )
