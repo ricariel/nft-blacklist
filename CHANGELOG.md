@@ -20,6 +20,7 @@ Generated automatically from [Conventional Commits](https://www.conventionalcomm
 
 ### 🔧 CI/Build
 
+- **workflows**: Bind the shared actions at @v2 ([24107df](https://git.zyria.de/pyrox/nft-blacklist/commit/24107df78b93601dcdda3e55be514bbf81f8864d))
 - **pre-commit**: Reject customer terms in this public repository ([5541ec7](https://git.zyria.de/pyrox/nft-blacklist/commit/5541ec7eae5ea485ab069ac9855f867dec8e1374))
 - **renovate**: Pass the host rules of the registries ([e7db55d](https://git.zyria.de/pyrox/nft-blacklist/commit/e7db55ddf78dcc445a43f788b4a78b879cf44992))
 - **workflows**: Gate renovate branches and cache the test deps ([48d42af](https://git.zyria.de/pyrox/nft-blacklist/commit/48d42af08d276e352a88a81854f60ac33e9f9575))
