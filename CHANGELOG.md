@@ -11,6 +11,7 @@ Generated automatically from [Conventional Commits](https://www.conventionalcomm
 
 ### ⬆️ Dependencies
 
+- **deps**: Update pre-commit hook pyrox/pre-commit-hooks ( v1.2.3 → v1.3.0 )
 - **deps**: Update pre-commit hook pyrox/pre-commit-hooks ( v1.2.1 → v1.2.3 )
 - **deps**: Update pre-commit hook pyrox/pre-commit-hooks ( v1.2.0 → v1.2.1 )
 - **deps**: Update pre-commit hook pyrox/pre-commit-hooks ( v1.1.3 → v1.2.0 )
@@ -19,6 +20,7 @@ Generated automatically from [Conventional Commits](https://www.conventionalcomm
 
 ### 🔧 CI/Build
 
+- **pre-commit**: Reject customer terms in this public repository ([5541ec7](https://git.zyria.de/pyrox/nft-blacklist/commit/5541ec7eae5ea485ab069ac9855f867dec8e1374))
 - **renovate**: Pass the host rules of the registries ([e7db55d](https://git.zyria.de/pyrox/nft-blacklist/commit/e7db55ddf78dcc445a43f788b4a78b879cf44992))
 - **workflows**: Gate renovate branches and cache the test deps ([48d42af](https://git.zyria.de/pyrox/nft-blacklist/commit/48d42af08d276e352a88a81854f60ac33e9f9575))
 - **workflows**: Take over the english workflow templates ([0f738e3](https://git.zyria.de/pyrox/nft-blacklist/commit/0f738e3f1dddbba38ae6fc35b3598d953bebf125))
